@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Datasets (Too large for GitHub)
+real_vs_fake/
+*.csv
+
+# Model files (Optional: Keep if <100MB, otherwise exclude)
+# *.h5
+# *.keras
+# We will keep .keras for now as it's the efficient one, but verify size if needed.
+# real_fake_classifier.h5 # This old one is likely large and unused now
+
+# OS generated files
+.DS_Store
+Thumbs.db
